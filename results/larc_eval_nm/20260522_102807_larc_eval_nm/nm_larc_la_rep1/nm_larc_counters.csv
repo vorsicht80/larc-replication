@@ -1,0 +1,5 @@
+timestamp_ms,total_spilled,total_restored,currently_externalized,failed_restores,nonce_gap_blocked
+1779415396872,0,0,0,0,0
+1779415426874,0,0,0,0,0
+1779415456874,0,0,0,0,0
+1779415486876,0,0,0,0,0

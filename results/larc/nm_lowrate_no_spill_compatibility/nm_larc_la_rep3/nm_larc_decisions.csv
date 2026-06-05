@@ -1,0 +1,5 @@
+timestamp_ms,event,hash,sender,nonce,locality_score,fee_gwei,age_ms,spill_score,latency_us
+1779421369184,SPILL,0xab3ad519,0x7e5f4552,26,0.0200,1,0,0,0
+1779421369184,SPILL,0x666cf7af,0x7e5f4552,27,0.0200,1,0,0,0
+1779421369184,SPILL,0xe56c8e99,0x7e5f4552,28,0.0200,1,0,0,0
+1779421369184,SPILL,0xa9589ccb,0x7e5f4552,29,0.0200,1,0,0,0
